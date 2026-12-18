@@ -45,13 +45,20 @@ Before researching, ask only for information not already present: dates and flex
 
 ## Google Maps｜Google 地图
 
-With the user's browser authorization and correct signed-in account: reuse or create a private Saved List named by the user; save places with Day/activity notes if the interface permits; create one Directions link per travel day; and use My Maps only for an overview. Explain that Saved Lists store places, not live routes. Before reordering accounts or signing out all Google accounts, explain impact and get immediate confirmation.
+With the user's browser authorization and correct signed-in account: reuse or create a private Saved List named by the user and apply the mandatory checks below. Create one Directions link per travel day; and use My Maps only for an overview. Explain that Saved Lists store places, not live routes. Before reordering accounts or signing out all Google accounts, explain impact and get immediate confirmation.
+
+### Mandatory map checks｜地图强制验收
+
+- 每个 Google Maps 私人行程收藏点都必须在该地点的备注栏写明「日期＋Day＋用途＋关键提醒」，例如「12/27 D04｜箭镇停车 · 停好车后步行去淘金」。保留用户已有备注。同一地点多次使用时，逐次列明日期与用途。
+- 按实际行程明确标注必去、备选、已预订等状态及停车、加油、住宿等用途。已订项目写明已确认的时间，未确认的内容不得写成已订。收藏夹简介、My Maps 卡片和路书文字均不能代替逐点备注。
+- 新增或调整行程后，同步核对并更新已有 Google Maps 收藏点、备注、每日导航链接及 My Maps 点位和路线，清理失效的行程指引。保留原有可见性和用户自写内容。
+- 交付前重新加载收藏夹，滚动或分页读完全部地点，对照最新路书逐项核验地点、日期、用途、状态及提醒，并检查是否漏收应有地点。重新打开 My Maps 核对受影响的标记和路线。报告「备注核验通过数／收藏总数」。只有备注覆盖率达到 100%、内容核对无误且无漏点，才能报告地图完成。若界面、权限或同步受限，列出未核实或未完成项及原因，不得仅凭地点总数或保存提示宣称完成。
 
 ## Deliverables｜交付物
 
 ### Ongoing updates for established trips｜既有行程同步规则
 
-- When the user supplies new relevant facts, a booking, correction, cancellation, supplier reply, or asks for an itinerary update, proactively reconcile the source and update all existing trip deliverables in the same task: shareable HTML file, the published mobile/home-screen link, and offline Excel backup. Also update the requirements/decision record and evidence archive where applicable. Do not wait for a separate instruction for each format; do not create a format the trip does not use. Preserve the trip's existing visibility and follow publication and access permissions.
+- When the user supplies new relevant facts, a booking, correction, cancellation, supplier reply, or asks for an itinerary update, proactively reconcile the source and update all existing trip deliverables in the same task: shareable HTML file, the published mobile/home-screen link, offline Excel backup, Google Maps Saved List and daily directions, and My Maps overview. Apply the mandatory map checks above for every itinerary or map change. Also update the requirements/decision record and evidence archive where applicable. Do not wait for a separate instruction for each format; do not create a format the trip does not use. Preserve the trip's existing visibility and follow publication and access permissions.
 - Locate and inspect the current authoritative files and live-site source before editing, preserve newer user changes, then verify the actual files, spreadsheet cells, and successful deployment. Local mobile source edits alone are not a published update. Check changed dates, status, costs, todos and affected days consistently; report each completed surface and any blocked or unpublished surface honestly. Ask for required filesystem escalation rather than stopping merely because the folder lies outside the sandbox.
 - Keep a current evidence ledger with original confirmation emails/screenshots, booking and cancellation history, actual amounts, currency, meal inclusion, deadlines, and source dates. Search existing mail and records proactively before calling known details unknown; quote supplier wording accurately and distinguish user confirmation, supplier confirmation, inference, and unanswered questions. Preserve evidence of cancellations separately from live bookings.
 - Default the user's private trip versions to showing reservation numbers and practical booking details as requested; do not strip them without permission. Preserve existing access controls and warn before any wider sharing.
