@@ -56,22 +56,30 @@ With the user's browser authorization and correct signed-in account: reuse or cr
 
 ## Deliverables｜交付物
 
+### Mobile offline PDF｜手机离线地图版 PDF（必交）
+
+- **生成来源** 从已核对的最新 HTML 生成手机竖版 PDF。先展开折叠内容，嵌入中文字体、图片和静态地图，保留可搜索、可复制的文字。每次更新从最新内容重新生成，避免旧地址、旧订位或失效链接残留。
+- **每日一页** 每天独立成页，放当天真实特色风景或体验照片。日期、住宿、路线与车程、定时活动、餐厅、停车及优先备选同页可读。内容过多时将补充资料移到可跳转的附页，保持正文清晰。
+- **地图与目录** 提供全程总图和逐日路线图，按实际游览顺序标注站点与交通方式。目录可跳到各天、路线图、住宿、订单和费用，各页可返回目录。静态图保留来源署名，清楚区分示意线与实际道路。
+- **点击导航** 为住宿、餐厅、活动入口、停车场及加油站保留可点击的 Google Maps 定位和每日路线链接。优先使用已核实的门牌、入口或订单坐标，同时印出可离线查阅的名称和地址。说明实时导航、路况和摄像头可能需要网络。
+- **交付验收** 打开最终 PDF，逐页渲染并按手机宽度检查中文、照片、地图、分页、裁切和文字重叠。断网检查内嵌内容与目录跳转，逐项核对链接目标、日期、站点顺序及关键导航落点。对照最新 HTML 核实订位姓名、时间、确认号、费用和付款状态，复查已取消或替换的内容。记录未通过或无法验证的项目，修复后重新验收。
+
 ### Ongoing updates for established trips｜既有行程同步规则
 
-- When the user supplies new relevant facts, a booking, correction, cancellation, supplier reply, or asks for an itinerary update, proactively reconcile the source and update all existing trip deliverables in the same task: shareable HTML file, the published mobile/home-screen link, offline Excel backup, Google Maps Saved List and daily directions, and My Maps overview. Apply the mandatory map checks above for every itinerary or map change. Also update the requirements/decision record and evidence archive where applicable. Do not wait for a separate instruction for each format; do not create a format the trip does not use. Preserve the trip's existing visibility and follow publication and access permissions.
+- When the user supplies new relevant facts, a booking, correction, cancellation, supplier reply, or asks for an itinerary update, proactively reconcile the source and update all existing trip deliverables in the same task: shareable HTML file, the published mobile/home-screen link, offline Excel backup, mobile offline map PDF, Google Maps Saved List and daily directions, and My Maps overview. Apply the mandatory map checks above for every itinerary or map change. Also update the requirements/decision record and evidence archive where applicable. Do not wait for a separate instruction for each format; include the offline map PDF by default for both new and existing roadbooks unless the user specifies otherwise. Preserve the trip's existing visibility and follow publication and access permissions.
 - Locate and inspect the current authoritative files and live-site source before editing, preserve newer user changes, then verify the actual files, spreadsheet cells, and successful deployment. Local mobile source edits alone are not a published update. Check changed dates, status, costs, todos and affected days consistently; report each completed surface and any blocked or unpublished surface honestly. Ask for required filesystem escalation rather than stopping merely because the folder lies outside the sandbox.
 - Keep a current evidence ledger with original confirmation emails/screenshots, booking and cancellation history, actual amounts, currency, meal inclusion, deadlines, and source dates. Search existing mail and records proactively before calling known details unknown; quote supplier wording accurately and distinguish user confirmation, supplier confirmation, inference, and unanswered questions. Preserve evidence of cancellations separately from live bookings.
 - Default the user's private trip versions to showing reservation numbers and practical booking details as requested; do not strip them without permission. Preserve existing access controls and warn before any wider sharing.
 - Every relevant day should identify breakfast and dinner location and whether included, hotel facilities and activities, travel mode, each leg's distance and realistic duration, parking, departure buffers, named shopping stops and weather alternatives. Reflect actual timed bookings on the correct day; use confirmed flight times and check for conflicts across all days after a schedule change. Where inventory is pending, distinguish available, request submitted and confirmed.
 - After every booking or price change update the expense summary in all relevant outputs: each item at its original amount and currency, payment status, cancellation, an estimated HKD total using a dated explicit exchange-rate assumption, and exclusions. Never omit a confirmed expense merely because payment is pending; investigate missing amounts in original records before marking unknown.
 
-既有行程收到新的订单、价格、邮件回复、时间变更或纠错时，主动同步已有的 HTML、已发布手机链接、离线 Excel，并更新需求书与证据；仅改手机源码不算发布完成。逐端核对结果，完成不了要明确说明。保留订单号、餐食、酒店活动、购物、每日路程和天气备选；费用保留原币并汇总港币，不把已知信息写成待核实。旧订单和取消凭证保留在档案中。
+既有行程收到新的订单、价格、邮件回复、时间变更或纠错时，主动同步五端：HTML、已发布手机版、Excel、离线地图版 PDF 和 Google Maps（收藏备注、每日导航及 My Maps 总图），并更新需求书与证据；仅改手机源码不算发布完成。逐端核对结果，完成不了要明确说明。保留订单号、餐食、酒店活动、购物、每日路程和天气备选；费用保留原币并汇总港币，不把已知信息写成待核实。旧订单和取消凭证保留在档案中。
 
 Use the language selected for that trip; the skill is bilingual but output language is not assumed. Every actual stop must include local official name, official local-language full address, searchable English name, postal code, phone, Google Maps link, and—where applicable—reliably sourced Mapcode. Never invent a Mapcode.
 
 - HTML roadbook: daily itinerary, stay, activities (including hotel facilities), shopping windows, longest drive, route buttons, booking status, costs/cancellation, evidence references, weather alternatives and decision branches.
-- Optional XLSX: daily itinerary; all-place navigation directory; costs/payment; hotel-and-meal decision record; shopping plan; pending/opening tracker; booking evidence and change log; contacts and pre-departure checklist.
-- Keep HTML, mobile site and XLSX in sync whenever a booking, price, route or confirmed activity changes; record the source evidence and impact check for material replacements. Recalculate the aggregate budget immediately after a confirmed payment, retaining an explicit list of excluded, refundable, cancelled and unpriced items.
+- XLSX: daily itinerary; all-place navigation directory; costs/payment; hotel-and-meal decision record; shopping plan; pending/opening tracker; booking evidence and change log; contacts and pre-departure checklist.
+- Keep HTML, the published mobile site, XLSX, the regenerated offline map PDF and Google Maps in sync after every itinerary, booking, price, route or activity change. Verify each against the same current trip records and report any blocked updates separately. Record the source evidence and impact check for material replacements. Recalculate the aggregate budget immediately after a confirmed payment, retaining an explicit list of excluded, refundable, cancelled and unpriced items.
 
 ## Departure-ready presentation｜出发版路书的呈现标准
 
