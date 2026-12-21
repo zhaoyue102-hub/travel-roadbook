@@ -33,6 +33,14 @@ Before researching, ask only for information not already present: dates and flex
 - Activities: use current official sources for seasonal operation, inventory, age/height/supervision, equipment, cancellation and weather constraints. Maintain a confirmed/pending/to-check status.
 - Routing: optimize for minimal backtracking and the user's maximum continuous drive. Use real driving segments, parking/rest/meal buffer, and cluster activities. Give each shopping stop a day, time window, purpose, opening-hours check, parking/pick-up notes and fallback; account for tax-free and luggage needs. Prefer a one-stop mall/hotel complex for food, games, shopping and indoor backup unless detouring materially worsens the day.
 
+### Holiday exceptions and original links｜假期休息日与原始链接
+
+- 在排程前查目的地当地日期、跨年年份、补假及分店公告。逐一检查餐厅、市场、超市、景点、活动、接驳与备选。用当季官网或订单核实，注明核对日期。普通周营业时间、旧年公告和已订时段均不能证明整段假期正常开放。
+- 在受影响的当天和实际到访日直接写明哪天休息、何时恢复、缩短时段或末班、对行程的影响和替代方案。区分整个市场与摊位、场馆与内部商户。未公布时写“假期时间待核”并给复查入口。时间表变动时重查接驳、用餐与后续预约。
+- 在当天卡片旁分别提供可点击的官网／菜单／订位、当前有效住宿原房源、接驳说明／时刻表／站点图和地图导航。按房源编号和有效订单核对，无法确认时标明待核并给平台行程入口。禁止用相似或已取消房源替代。不得发布带登录、付款、改订或取消令牌的链接。
+- 同步 HTML、已发布私密手机版、唯一 Excel 的每日行程和可点击 PDF。地图收藏备注注明日期、用途、关键休息日和可用原始来源。离线保留必要时间、地址及时间表证据。验收时逐端核对原始网址、分店、房源、日期和可点击区域，明确未完成的端。
+- Show verified closure and reopening dates, limited service and alternatives on affected days. Keep dated branch-specific sources, exact listing and shuttle links distinct from navigation. Verify links and offline details across deliverables.
+
 ## Bookings and reminders｜预订与提醒
 
 - Search, compare and prepare forms within scope. The user completes passwords, MFA and CAPTCHA.
